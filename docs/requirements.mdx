@@ -33,6 +33,77 @@ Voice generation does not require these tools. The **RENDER** workflow does:
 
 The app detects both tools and shows a setup checklist. Custom executable paths can be configured when automatic detection fails. See [Rendering videos](./rendering).
 
+### macOS: install a browser for rendering
+
+macOS builds are not part of the current release; this applies when you run Qontent Tube from source on a Mac.
+
+Homebrew no longer installs Chromium: `brew install chromium` and `brew install --cask chromium` fail with _"Cask 'chromium' has been disabled because it does not pass the macOS Gatekeeper check"_. Use one of these instead.
+
+**Google Chrome or Microsoft Edge (simplest).** If one is already in `/Applications`, you only need to give Qontent Tube its path (see [Point Qontent Tube to the browser](#point-qontent-tube-to-the-browser) below). Otherwise install it from the vendor's website, or with Homebrew, whose casks for these browsers are signed and still work:
+
+```bash
+brew install --cask google-chrome
+# or
+brew install --cask microsoft-edge
+```
+
+**Chromium through Playwright (npm or Bun).** Playwright downloads Google's _Chrome for Testing_, a signed Chromium build meant for automation. Run it once with whichever tool you have; nothing is added to your project:
+
+```bash
+npx playwright install chromium
+# or
+bunx playwright install chromium
+```
+
+To keep the `playwright` command available everywhere, install it globally first:
+
+```bash
+npm install --global playwright   # or: bun add --global playwright
+playwright install chromium
+```
+
+The browser is saved under `~/Library/Caches/ms-playwright/`. Its executable is inside the app bundle; the folder number changes with each Playwright version:
+
+```text
+~/Library/Caches/ms-playwright/chromium-<version>/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+```
+
+On an Intel Mac the folder is `chrome-mac-x64`. Find yours with:
+
+```bash
+ls -d ~/Library/Caches/ms-playwright/chromium-*/chrome-mac*/*.app/Contents/MacOS/*
+```
+
+**Without npm or Bun.** Download the _chrome_ zip for `mac-arm64` (or `mac-x64`) from the official [Chrome for Testing availability page](https://googlechromelabs.github.io/chrome-for-testing/), unzip it, and move `Google Chrome for Testing.app` wherever you like, such as `~/Applications`. If macOS blocks the downloaded app the first time, open it once from Finder with **Control-click → Open**, or clear the download flag:
+
+```bash
+xattr -dr com.apple.quarantine "$HOME/Applications/Google Chrome for Testing.app"
+```
+
+#### Point Qontent Tube to the browser
+
+On macOS, automatic detection only finds browsers available as a terminal command (such as `google-chrome` or `chromium`). Apps in `/Applications` or Playwright's cache are not found on their own, so give Qontent Tube the executable path, the file inside `Contents/MacOS/`, not the `.app` folder:
+
+| Browser                    | Executable path                                                                    |
+| -------------------------- | ---------------------------------------------------------------------------------- |
+| Google Chrome              | `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`                     |
+| Microsoft Edge             | `/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge`                   |
+| Chrome for Testing         | `…/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing`         |
+
+Either paste it into **RENDER → Browser path (optional)** and choose **Save paths**, or set it before starting Qontent Tube:
+
+```bash
+export QONTENT_TUBE_BROWSER="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+```
+
+Check that the path is right by running it with `--version` (keep the quotes; the path contains spaces):
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version
+```
+
+ffmpeg still installs normally on macOS with `brew install ffmpeg`.
+
 ## Required for recording product demos
 
 [Capture a product demo](./capture-a-product-demo) records on your computer with the same tools rendering uses, so nothing else is downloaded:

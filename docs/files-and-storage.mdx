@@ -51,3 +51,30 @@ Only safe, top-level `.md` files are discovered. Qontent Tube ignores nested fil
 Restore a missing file with the same name and refresh to reconnect it. An external rename appears as one missing script and one newly discovered script; Qontent Tube does not guess that they are the same document.
 
 Reconciliation never rewrites the files it observes. If storage cannot be listed safely, the last known project tree remains unchanged.
+
+## Edit scripts outside the app without losing animations
+
+A script's storyboard, captures, and animations live in files beside it (`<script>.storyboard.json`, `<script>.capture.yaml`, and `compositions/`) and are attached to scenes by their **position** in the script: the first `##` heading is scene 1, the second is scene 2, and so on.
+
+When you save in the Qontent Tube editor, the app compares the new script with the previous version and moves each scene's animations with it: scenes you insert start empty, a renamed heading keeps its scene, and a deleted scene is kept for review instead of being attached to its neighbour. An external editor gives Qontent Tube only the new file, without the version before it, so it cannot always tell which scene went where.
+
+**Safe to do in any editor**
+
+- Change dialogue, directions, and wording inside a scene.
+- Rename a scene heading, as long as nothing else about the structure changes in the same edit.
+- Edit front matter such as style, roster, or formats.
+
+**Do these in the Qontent Tube editor**
+
+- Add, remove, or reorder scenes (`##` headings).
+- Rename a heading together with any of the above.
+- Rename or move the `.md` file. An external rename looks like one missing script and one new script, and its storyboard and capture files keep the old name.
+
+**Good habits**
+
+- Close the script in Qontent Tube, or make sure it has no unsaved changes, before editing it elsewhere; then use **Refresh** on the project.
+- Make one kind of change per save: a structural change in the app, wording changes anywhere.
+- Keep the script and its sidecar files together under version control (for example, Git) or in the same backup, so you can return to a matching set.
+- Never edit the scene IDs inside `.storyboard.json` or `.capture.yaml` by hand.
+
+If the storyboard shows **"Some anchors moved or disappeared after script edits. Nothing was deleted; review the marked scenes."**, the animations are still on disk. Before approving, regenerating, or rendering, check that every marked scene shows the animation you expect. If one moved, stop editing that script and restore the script and its sidecar files together from your backup.
