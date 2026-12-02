@@ -1,0 +1,72 @@
+---
+title: Topic radar
+description: Watch feeds, channels, keywords, and comments on your own posts, and get scored topic suggestions for a Show, each with its reason.
+---
+
+# Topic radar
+
+The **topic radar** suggests the next topics for a Show. It watches sources you choose, fetches them on your computer, and scores each suggestion with a stated reason.
+
+Open **Topic radar** from the sidebar, or from the Show's page. When there are new suggestions, the sidebar link reads **Topic radar · 3 new**.
+
+![The topic radar: a scored suggestion with its urgency, template, sources and reason, and the watched sources](/img/v050/topic-radar.png)
+
+## Watched sources
+
+Each Show keeps its own list:
+
+| Source                     | How it is watched                                                                                                         |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| **Feed**                   | An RSS or Atom link. It is fetched once when you add it, to check it is a feed and read its title.                        |
+| **Channel** or **account** | Through its public feed, for example a YouTube channel's RSS link. Sites without a feed are not scraped.                  |
+| **Keyword**                | Filters items from the Show's feeds: only items whose headline or summary mention it are kept. It is not a web search.    |
+| **Comments on my posts**   | Comments on posts Qontent Tube published from a connected account, where the network allows reading them (YouTube today). |
+
+- **Pause or remove:** pause a source to skip it for a while, or remove it.
+- **Refused sources:** a web page instead of a feed, a broken feed, and addresses on your own network are refused with a reason.
+
+## Schedule
+
+The radar checks every Show's sources **every 6 hours** while the app is open. You can change this for each Show, from 1 to 48 hours.
+
+- **After the app was closed:** if the last check is older than the interval when the app starts, it checks right away.
+- **Check now** runs a check immediately.
+- **Nothing runs while the app is closed.**
+
+## What is sent to the model
+
+Only new items are scored, at most 50 per check, through the Show's model provider. The request holds only:
+
+- each item's **headline**, a **summary of at most 300 characters**, its kind, and its date;
+- the Show's name, its description (as the audience), and its templates;
+- the key terms of topics you dismissed.
+
+Never sent:
+
+- full articles;
+- authors;
+- the authors of comments (comments are kept as text only);
+- account tokens.
+
+Without a model provider, items are listed as they came in, unscored.
+
+## Suggestions
+
+Items about the same story are grouped into one suggestion. Each card shows:
+
+- the headline;
+- its **urgency**: Urgent, This month, or Evergreen;
+- the suggested template;
+- how many sources it rests on;
+- a **fit** score from 0 to 100;
+- the reason for that score.
+
+What you can do with a card:
+
+- **Save** keeps it under **Saved**. Later checks never remove it.
+- **Dismiss** hides it and remembers its key terms, so similar items score lower next time. **Undo** brings it back.
+- **Start production →** opens [Start](./start-an-episode.mdx) for the Show. The idea is filled in from the headline and reason, and every source link is attached as a **Research only** reference.
+
+![Start production → opens Start with the idea and two research-only references being read](/img/v050/start-from-topic.png)
+
+When you accept a template suggestion on the Show's [Learn](./learn.mdx) page, topics with that template score higher on the radar.

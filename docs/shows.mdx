@@ -1,0 +1,80 @@
+---
+title: Shows
+description: Keep a channel or series' writing voice, spoken voice, defaults, and history in one preset that every episode follows.
+---
+
+# Shows
+
+A **Show** is a preset for a channel or series, such as _HAPI Explained_. Pick it once when you start an episode. Its style, voices, look, formats, and accounts come with it.
+
+Shows are stored on your computer, not inside a project, because one Show is used by many projects. Open **Shows** in the sidebar, or search "Shows" in the command palette.
+
+Each Show has four tabs: **Writing voice**, **Spoken voice**, **Defaults**, and **History**. From the Show's header you can also open its **[Learn](./learn.mdx)** page and its **[Topic radar](./topic-radar.mdx)**.
+
+## Writing voice
+
+The writing voice is how you write, learned from your own samples.
+
+1. **Add samples.** Use past scripts (`.md`), transcripts (`.vtt`, `.srt`), or posts (`.txt`, or **Paste text**). From a Qontent Tube script, only the dialogue counts. From captions, only the words count.
+2. **Learn from samples.** Each sample is analyzed once with the Show's model provider, and the result is kept with the sample. Learning again with the same samples makes no new model call. With **Manual** as the provider, you get one prompt per sample to paste into any chat app; paste the replies back.
+3. **Review the profile.** It has four traits on a 1–5 scale: formality, humor, technical depth, and sentence length. It also lists signature phrases, words to never use, and your usual intro and outro. Each learned item shows which samples it came from.
+4. **Adjust it.** Move a slider or edit a list. Your adjustments are kept apart from what was learned, so learning again never undoes them. The reset button next to a slider returns it to the learned value.
+5. **Remove a sample**, and its influence goes with it. The profile is rebuilt from the remaining samples without asking the model again.
+
+**Preview: the same idea, two ways** shows a generic draft next to the same idea in your voice, with banned words struck through. It refreshes shortly after you move a slider.
+
+![A Show's writing voice: traits learned from your samples, and the same idea written generically and in your voice](/img/v050/shows-writing-voice.png)
+
+## Spoken voice
+
+- **Roster.** Map each script speaker (`NARRATOR`, `EXPERT`, `ADRIAN`) to a member of the Show's roster. A member set to **You · camera + mic** is recorded with the teleprompter (see [Record your lines](./record-your-lines.mdx)).
+- **Pronunciation.** Enter a word and how to say it, for example `MCP` → "em see pee".
+  - Every AI voice in the Show says it that way, and the teleprompter accepts it when you say it.
+  - Captions and the script keep the written word.
+  - Changing one entry regenerates only the lines that contain it.
+  - **Play** (after saving) says it in the cast's first AI voice.
+
+A script belongs to a Show through its front matter:
+
+```markdown
+---
+roster: explainers
+show: hapi-explained
+---
+```
+
+## Defaults
+
+The **Defaults** tab sets:
+
+- **Look:** theme and thumbnail style.
+- **Formats:** for example Video 16:9, a Short written as its own cut, and a LinkedIn post.
+- **Languages**, **roster**, and a **schedule hint**.
+- **Model provider** for research and drafting: your Anthropic or OpenAI key, a local model, or Manual.
+- **Templates & gates.** Every template keeps the _final_ gate. The News fast path keeps only _sources_ and _final_.
+
+**Send private files to the provider** is off by default. While it is off, files you mark private are used on this computer only.
+
+A **local model** is any OpenAI-compatible server on this computer, for example Ollama (`http://127.0.0.1:11434/v1`) or LM Studio (`http://127.0.0.1:1234/v1`). Only addresses on this computer are accepted.
+
+## History
+
+Every change to the writing voice and its preferences is saved as a new version, with what caused it:
+
+- **Created**
+- **Edited**
+- **Accepted suggestion**, from [Learn](./learn.mdx)
+- **Undid suggestion**
+- **Restored version _n_**
+
+**Restore** brings back an earlier version by saving it as a new one. Nothing is ever deleted.
+
+![The History tab: every profile version with its cause, and Restore](/img/v050/shows-history.png)
+
+## Export and import
+
+- **More → Export** writes `<show>.qtshow.json`. It holds the defaults, templates and gates, cast, pronunciations, and the learned and adjusted style.
+- **Export with samples** also includes the sample text and its stored analyses, so the computer that imports it needs no model call.
+- **Provider keys are never exported.**
+
+**Import a Show file** creates a new Show. It lists any defaults that don't match this computer, such as a missing theme or a provider that isn't set up.

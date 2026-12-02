@@ -1,0 +1,76 @@
+---
+title: Learn
+description: See your Show's episode results grouped by the choices you made, and accept, reject, or undo evidence-based suggestions for the Show.
+---
+
+# Learn
+
+**Learn** connects the results of a Show's published episodes to the choices you made when producing them, and suggests small updates to the Show. **Nothing changes until you accept a suggestion, and every accepted change can be undone.**
+
+Open it from the Show's page (**Learn**).
+
+![Learn: a suggested update with its evidence, groups with their episode counts, and every episode's results](/img/v050/learn.png)
+
+## What is measured
+
+Each episode with at least one published post appears in the table, with one row of results.
+
+**Where results come from:** the posts it was published as, on YouTube, LinkedIn, X, and other networks, as read by [Queue & results](./queue-and-results.mdx).
+
+**Metrics:**
+
+- **Views**
+- **Still watching at 0:30:** YouTube only, read from the audience retention curve when you allowed results.
+- **Average watched**
+- **Engagement:** reactions, comments, and shares per view. It counts only when a network reports all of them.
+
+**Episode totals** are view-weighted averages across the networks that report the metric.
+
+A metric that a network does not report is shown as **unavailable**, never as zero, and that episode is left out of that metric's comparison.
+
+**Your choices**, tracked for each episode:
+
+- **Template**
+- **Hook type:** question, bold claim, or story, from the opening you chose in [Script review](./script-review.mdx).
+- **Formats**
+- **Own-cut Short:** whether the Short was written as its own cut.
+
+## Evidence rules
+
+Suggestions are worked out by the app, not by a model:
+
+- **Grouping:** episodes are grouped by hook type, template, and own-cut Short.
+- **Minimum evidence:** a finding needs at least two groups to compare, and **at least three episodes** in the group that report the metric.
+- **Minimum lift:** the group's average must beat the **median of the other episodes** by at least **10%**.
+- **Metric order:** still watching at 0:30 first, then average watched, then engagement.
+
+A group with too few episodes shows how many more it needs, for example **2 more episodes needed**.
+
+**Look for suggestions** turns new findings into suggestions. A rejected suggestion does not come back unless the evidence changes, for example after a new episode or new results.
+
+| When this did better                                    | The suggested change                                                           |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| A hook type                                             | Briefs and scripts ask for that kind of opening, when it fits                  |
+| A template                                              | Topics with that template score higher on the [topic radar](./topic-radar.mdx) |
+| Shorts written as their own cut (or cut from the video) | That becomes the Short's default on [Start](./start-an-episode.mdx)            |
+
+## What is sent to the model
+
+The Show's model only writes the wording of each suggestion. For each finding, it receives only:
+
+- the group;
+- the metric;
+- the group's value and the median;
+- how many episodes were compared;
+- the date range;
+- the proposed change.
+
+It never receives post-level metrics, post or account IDs, comment text, or episode titles. A suggestion is refused if it claims a cause or promises a result ("will", "drives", "because"…), or if it leaves out the episode count. Without a model, Qontent Tube writes the plain wording itself.
+
+## Accept, reject, undo
+
+- **Accept** applies the change to the Show as a new profile version. Only the Show's preferences change.
+- **Undo** brings back the version from before you accepted, saved as another new version. The suggestion becomes pending again.
+- **Reject** keeps the Show as it is.
+
+Every version is listed in the Show's [History](./shows.mdx#history) tab, where you can also restore any of them.

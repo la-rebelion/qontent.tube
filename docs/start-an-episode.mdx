@@ -1,0 +1,80 @@
+---
+title: Start an episode
+description: Turn an idea and the material behind it (links, files, images, videos, voice notes) into a saved episode, read on your computer.
+---
+
+# Start an episode
+
+**Start** is where an episode begins. It has one idea box that also takes the material you start from: a talk you watched, two articles, a screenshot, a voice note. Qontent Tube reads that material on your computer and remembers what each piece may be used for. It saves everything as an **episode** before any research or drafting is done.
+
+Open **Start** in the sidebar, or search "Start an episode" in the command palette. The page asks **What do you want to produce?** The episode is saved in the open project's folder.
+
+![Start: the idea box, the references section, and "Here's what I understood"](/img/v050/start-understood.png)
+
+## What you can add
+
+| Add                              | How                                   | What Qontent Tube keeps                                                                |
+| -------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------- |
+| Idea                             | Type it in the idea box               | The text, editable until you continue                                                  |
+| Web link                         | **Link**, or paste or drag a link     | The page's main text, title, author, publish date, site name, and when it was fetched  |
+| Video file                       | **Video**, or drop it                 | A transcript with word timings, made on this computer                                  |
+| Voice note                       | **Voice note**, or drop an audio file | A transcript, added to the idea box for you to edit                                    |
+| Image (PNG, JPEG, WebP)          | **Image**, or drop it                 | The image, and a caption you write (or one from your Show's provider, if you allow it) |
+| File (Markdown, text, PDF, Word) | **File**, or drop it                  | The file's text and page count                                                         |
+
+Each reference gets a short **source ID** (**S1**, **S2**, …) in the order you add it. Research and drafting cite references by these IDs. An ID is never reused in an episode, even after you remove its reference.
+
+A link to a video page is read as a web page: its title and description. Qontent Tube does not download videos from websites. If you have the right to, download the recording yourself and attach the file.
+
+## Usage rights
+
+Every reference has one usage right. Later steps never quote or show a reference beyond it.
+
+| Usage                       | Drafting may                        |
+| --------------------------- | ----------------------------------- |
+| **Research only** (default) | Use its facts, citing its source ID |
+| **Quote with credit**       | Also quote it, with credit          |
+| **Show on screen**          | Also show it in the video           |
+
+**Show on screen** stays unavailable for a video until you tick **I own this video or have the rights**. That statement is saved with the time you ticked it.
+
+## What stays on your computer
+
+- **Links are fetched on this computer.** The site sees your computer's address, as it would in a browser.
+  - Only public `https://` addresses are fetched.
+  - Addresses on your own network (`192.168.…`, `intranet.local`, `localhost`) are refused with a reason, and no request is made to them.
+- **Video and voice notes are transcribed on this computer** with the speech model from **Settings › Speech**. The audio is never sent to a provider. Without a speech model, the reference says so; the file stays attached and you can type the idea instead.
+- **Files you attach are private.** Your Show's model provider sees them only when both of these are on: the Show allows private files, and **Private files may be sent to the model provider** is on for this episode. Links are not private.
+- **Images are sent only when you say so.** Either write the caption yourself, or choose **Send this image to _provider_ for a caption**. Only that one image is sent, once.
+
+## Reading, re-reading, and changes
+
+**Reading:**
+
+- Each reference is read on its own, so a slow video never holds up the others.
+- A file that can't be read doesn't stop the rest. For example, a scanned PDF shows **No text found**.
+- You can **Cancel** a reference while it's being read.
+- If reading is interrupted by closing the app, the reference shows **Interrupted**, with **Resume**.
+
+**Re-reading costs nothing.** Reading again with the same references makes no fetch, transcription, or provider call; each reference reports that it **reused** its earlier result. **Fetch again** reads a web page anew. If the page changed, the reference shows **Updated**, and the earlier version is kept.
+
+## Here's what I understood
+
+Before you continue, the side panel shows what Qontent Tube read from your idea, combined with your Show's defaults. It is worked out by simple rules, not by a model, so nothing is drafted yet. You can change any of it:
+
+- **Show** and **Template**: Explainer, Tutorial, News fast path, Product demo, or your Show's own templates.
+- **Formats** and their target lengths. For example:
+  - "Make a Short too" adds a 9:16 Short written as its own cut.
+  - "and a LinkedIn post" adds a post.
+  - "a 7-minute video" sets the length.
+- **Who voices what.** "I want to say the intro myself" gives the intro to you and the rest to the narrator.
+- **News fast path** turns on for news-like ideas. Only the Sources and Final gates apply.
+- **Private files may be sent to the model provider** starts from the Show's setting.
+
+**Research & draft the brief** saves the episode and opens its [Brief](./research-and-brief.mdx). Nothing is researched or drafted until you ask for it there.
+
+With the **Product demo** template, the button is **Open the guided demo** instead. The [guided demo](./capture-a-product-demo.mdx) opens with your idea as its story and your links offered as targets.
+
+## Where it is saved
+
+Everything lives in the project folder, under `.qontent-tube/episodes/<episode>/`: the idea, settings, references and their usage, the extracted text and transcripts, and attached files exactly as you attached them. Copy the project folder, and the episode comes with it.

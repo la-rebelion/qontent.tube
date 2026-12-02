@@ -1,0 +1,49 @@
+---
+title: The episode flow
+description: Follow an episode from Start to Learn with one flow bar that shows where each step stands and what it is waiting for.
+---
+
+# The episode flow
+
+Every episode screen shows the same **flow bar**:
+
+**Start → Brief → Script → Scenes → Render → Package → Publish → Learn**
+
+Each step shows its state:
+
+- **Not started**
+- **In progress**
+- **Waiting for you:** a decision is needed.
+- **Approved**
+- **Done**
+- **Not yet:** it waits for an earlier step. Selecting it tells you what it's waiting for.
+
+The current step is highlighted. In Studio, a script approved in an episode shows an **Episode** chip (**Video** or **Short**) and the same bar.
+
+States are never stored. They are worked out from the episode's approvals and the work linked to it, so they always match what really happened.
+
+![The episode's Render step: the flow bar, the approved render, and Package as the current step](/img/v050/flow-render.png)
+
+## The steps
+
+| Step        | Where it opens                                                           | Done when                            |
+| ----------- | ------------------------------------------------------------------------ | ------------------------------------ |
+| **Start**   | [Start](./start-an-episode.mdx)                                          | The episode is saved                 |
+| **Brief**   | [Research and the brief](./research-and-brief.mdx)                       | The brief is approved                |
+| **Script**  | [Script review](./script-review.mdx)                                     | The script is approved               |
+| **Scenes**  | The script in Studio and the teleprompter                                | A render has finished                |
+| **Render**  | The episode's Render screen                                              | You approve a render for each format |
+| **Package** | [Packaging](./packaging.mdx)                                             | The package is approved              |
+| **Publish** | The [publish composer](./publish-composer.mdx), with the approved render | A post went out                      |
+| **Learn**   | [Queue & results](./queue-and-results.mdx) for the episode's video       | —                                    |
+
+**Render** lists every render of the episode's scripts, wherever you started it.
+
+- **Approving:** a finished render shows **waiting for you**. Choose **Approve this render** for each format, one for the video and one for the Short. That records the episode's final approval.
+- **Deleting:** if you delete the approved render, Render goes back to not started.
+
+For a **Product demo** episode, Render is its [production run](./productions.mdx). The step shows the gate the run is waiting at, and the run's final approval counts as the episode's final approval.
+
+On the **News fast path**, Brief shows the sources approval, and Script needs no approval of its own.
+
+To see what a Show learns across all its episodes, open the Show's [Learn](./learn.mdx) page.

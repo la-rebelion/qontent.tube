@@ -1,0 +1,77 @@
+---
+title: Research and the brief
+description: Summarize every source with cited facts, settle where sources disagree, and approve a short brief before any script is written.
+---
+
+# Research and the brief
+
+The **Brief** step turns an episode's references into a short plan you approve before any script is written. Every point names the sources it came from. Where sources disagree, you decide what the video says.
+
+**Research & draft the brief** on [Start](./start-an-episode.mdx) opens it.
+
+![The Brief: what the sources say, where they disagree, and the draft brief with its source chips](/img/v050/brief-disagreement.png)
+
+## What the sources say
+
+**Research the sources** reads each reference on its own:
+
+- **A summary and key facts for each source.** Facts are plain facts, **numbers**, and **quotes**. Each has an ID (**C1**, **C2**, …) and the source it came from (**S1**, **S2**, …), and points to the exact words in that source.
+- **The source's age:** its publish date when it has one, otherwise when it was fetched or attached.
+- **A count in the header**, for example **5 sources · 11 facts**.
+
+A model can never cite a source the episode doesn't have. A reply that names an unknown source is sent back once to be fixed, and refused otherwise.
+
+- **Usage rights carry over.** A quote from a **Research only** source is kept as a fact to paraphrase, never as a quote. It shows **Paraphrase: S1 may not be quoted**.
+- **Private files stay private.** If the episode or its Show doesn't allow sending private files, those files are marked **Used locally only**. Add the facts you need from them by hand.
+- **Reading again costs nothing.** Research is cached for each source by its content. Adding a sixth reference summarizes only that one.
+- **Without a provider**, each source offers **Copy the prompt** and a box for the reply. The reply is checked exactly like a provider's.
+
+## Sources disagree
+
+After the summaries, the facts (never the whole sources) are checked for places where sources answer the same question differently. For example, S5 says **41% of teams** and S1 says **about a quarter**. The **Sources disagree** card shows:
+
+- the question;
+- each side's fact, source, and age;
+- three ways to settle it.
+
+| Choice                  | What happens to the brief                        |
+| ----------------------- | ------------------------------------------------ |
+| **Use S5** (one source) | Points about it keep only that source's fact     |
+| **Present both**        | Points about it cite both facts and both sources |
+| **Leave the point out** | Points about it are excluded                     |
+
+You can change your choice later. To flag a disagreement the check missed, tick two or more facts and choose **Mark as conflicting**.
+
+## The brief
+
+**Draft the brief** writes the brief from the settled facts only:
+
+- **Three angles**, each with its own key claim.
+- **Audience.**
+- **Points**, in order, each with its source chips.
+- **What to avoid.**
+- **The call to action.**
+- **The episode's formats.**
+
+You can edit anything:
+
+- **Reorder points** by dragging, or by focusing a point's handle and using the arrow keys.
+- **Turn off Include** to keep a point out of the script.
+- **Edited points** are marked **Edited by you**.
+
+**Redraft with a note** (for example "less theory, more fixes") makes a new draft. Points you edited stay as you wrote them. If the note asks to change one of them, the suggestion waits for you: **Use the suggestion** or **Keep mine**.
+
+## Approving
+
+**Approve the brief** stays disabled while something is still open, and says what. The link under it jumps to the first open item:
+
+- **Resolve 1 source disagreement**
+- **Add a source to 1 point**
+- **Paraphrase 1 quote**
+- **Review 1 change to your edits**
+
+Approving freezes that draft as **brief v1** (then v2, and so on), and the [Script step](./script-review.mdx) opens. A later edit makes a new draft and reopens approval. Until you approve again, the Script step keeps using the approved version and shows that the brief changed.
+
+On the **News fast path**, the button reads **Approve sources**. Approving the sources also freezes the brief.
+
+![The approved brief: brief v1 is frozen and the Script step is available](/img/v050/brief-approved.png)

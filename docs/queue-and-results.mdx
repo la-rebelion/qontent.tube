@@ -42,7 +42,7 @@ Some platforms need an optional permission to share results. You grant it with *
 
 | Platform | Metrics (platform's words) | Optional permission |
 |---|---|---|
-| YouTube | Views, Likes, Comments. With the permission: Average percentage viewed, Watch time (minutes) | YouTube Analytics (read-only) |
+| YouTube | Views, Likes, Comments. With the permission: Average percentage viewed, Watch time (minutes), Still watching at 0:30 | YouTube Analytics (read-only) |
 | Instagram | Views, Accounts reached, Likes, Comments, Shares, Saves | `instagram_manage_insights` |
 | Facebook Page | Video views, Reach, Average watch time, Reactions | `read_insights` |
 | TikTok | Views, Likes, Comments, Shares | `video.list` |
@@ -68,3 +68,5 @@ Below the calendar, each account shows how your formats compare, measured by the
 ## Privacy and retention
 
 Results and summaries are stored on your computer, next to your publish history. They hold post IDs, states, metric values with their platform labels, and when each was read. They never hold tokens or the platform's raw responses. Disconnecting an account stops reading its results; what was read stays with the publish history. QT Cloud only handles results for batches you sent to it, and only within that batch's retention (see [Scheduled publishing](./scheduled-publishing.mdx)).
+
+Results of episodes are also grouped by the choices made in producing them on each Show's [Learn](./learn.mdx) page.

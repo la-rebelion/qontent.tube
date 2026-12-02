@@ -1,0 +1,97 @@
+---
+title: Packaging
+description: Prepare the title, description with chapters and sources, tags, cover, and AI-disclosure labels for each approved video, then open Publish with all of it filled in.
+---
+
+# Packaging
+
+The **Package** step prepares everything that goes around an approved video before it is published:
+
+- the title;
+- the description, with chapters and sources;
+- tags;
+- the cover;
+- the labels each platform asks for when a video contains AI voices or other synthetic media.
+
+Open it from the [flow bar](./episode-flow.mdx) once a render is approved. **Draft the package** writes one package for each approved video, from the approved brief and script. The 16:9 video and the Short each get their own.
+
+![The Package step: platforms, titles with their limits, the cited description, chapters, tags, cover, and the disclosure labels](/img/v050/package.png)
+
+## Platforms and limits
+
+A package targets the networks of your [connected accounts](./connected-accounts.mdx), or YouTube when none are connected. Toggle platforms at the top. Every limit comes from the same platform profiles the publish composer uses.
+
+## Title
+
+You get three or more title options that keep the brief's key claim. Each shows its length against the strictest limit of the chosen platforms. A title that's too long can't be chosen, and says why, for example **112 / 100 on YouTube: shorten it to use it**.
+
+## Description
+
+The description is written in short paragraphs. A paragraph that states a fact, number, or quote lists the sources it rests on.
+
+A claim without a source is flagged. Fix it with one of these:
+
+- **Add a source**
+- **It states no claim**, for a paragraph that only invites or summarizes
+- **Remove**
+
+Approval waits until no flagged claim remains.
+
+Qontent Tube adds:
+
+- **Chapters** from the approved render's scene timings. When you approve a newer render, the chapters follow it.
+- **Sources:** only the sources the description cites, credited as each source's usage right allows.
+
+Each platform gets the longest version that fits its limit:
+
+1. the full description;
+2. then without chapters;
+3. then without the source list;
+4. then as many whole paragraphs as fit (X's 280 characters, for example).
+
+**The description as posted** shows the full text.
+
+## Tags and cover
+
+- **Tags:** add, edit, and remove tags. The count is checked against each platform's tag limit.
+- **Cover:** two cover options are rendered for each format, from the Show's theme colours, its cast characters, and the chosen title. Video covers are 1280×720; Short covers are 1080×1920.
+  - Pick one, or render them again after changing the title.
+  - Or upload your own PNG or JPEG, up to 10 MB.
+
+## Disclosures
+
+Qontent Tube detects what the video contains, scene by scene:
+
+| Detected                 | From                                                   |
+| ------------------------ | ------------------------------------------------------ |
+| AI voices                | Synthesized roster voices, and your AI stand-in voice  |
+| Synthetic characters     | Characters on the storyboard                           |
+| AI-generated images      | Generated backgrounds and AI-assisted animations       |
+| Real footage or captures | Screen captures, library media, and picture-in-picture |
+| You on camera            | Your recorded takes shown picture-in-picture           |
+
+If detection missed something, such as an AI image you uploaded, add it by hand.
+
+For each platform, what was detected maps to that platform's own label. For example, AI voices on YouTube require **Altered or synthetic content**.
+
+- **Required labels start switched on.**
+- **Turning one off blocks approval**, with the message **Turn on the AI label for every platform to continue**.
+
+The panel shows which version of the disclosure rules it used. The labels are what platforms ask for, not legal advice.
+
+### Rule updates
+
+The disclosure rules are data. Qontent Tube ships with a copy and checks for a newer one at most once a day. A downloaded file is used only if it passes two checks:
+
+- its digital signature matches the key built into the app;
+- it has the expected format.
+
+Otherwise it is ignored, and the previous rules stay in use.
+
+## Approve and publish
+
+**Approve and open Publish** opens the [publish composer](./publish-composer.mdx). It has one target per connected account and format, each filled in from the package: the title, the description that fits that platform, the tags, and the disclosure labels.
+
+Fields that came from the package are marked. If you edit one in the composer, it becomes your own text and the package itself is left unchanged.
+
+If you later turn a required label off in the composer, its preflight check fails and names the rules version that required the label.

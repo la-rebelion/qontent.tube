@@ -1,0 +1,64 @@
+---
+title: Script review
+description: Draft one script per format from the approved brief, check every claim's sources, pick a hook, hear it read aloud, and hand it to Studio.
+---
+
+# Script review
+
+The **Script** step turns the approved [brief](./research-and-brief.mdx) into one script per format. Here you check every claim and how the script sounds. Approving hands it to Studio in the same [Markdown format](./writing-scripts.mdx) Studio and the teleprompter already use.
+
+The step opens once the brief is approved. Until then, it says **Approve the brief first**.
+
+![Script review: lines with their source chips, an unsourced claim with its fixes, hooks, the style check, read aloud, and approval](/img/v050/script-review.png)
+
+## One draft per format
+
+**Draft the scripts** writes one draft for each of the episode's formats, each in its own tab:
+
+| Format                                 | What it is                                                                        |
+| -------------------------------------- | --------------------------------------------------------------------------------- |
+| **Video 16:9**                         | The long video: scenes of spoken lines in the Show's cast voices                  |
+| **Short 9:16**                         | Its own cut, with its own hook, within its target length. Not a trim of the video |
+| **LinkedIn post** (or another network) | Text paragraphs, kept in the episode for packaging and publishing                 |
+
+Drafts are written only from the approved brief and the Show's style profile. Every speaker is a role from the Show's cast. Lines you voice yourself show **you · teleprompter**.
+
+- **Drafting again costs nothing.** Drafting again with the same brief and style reuses the earlier draft, with no provider call.
+- **Redraft with a note** (for example "shorter, more concrete") writes a new draft of one format.
+- **The runtime bar** compares each format's length with its target. It estimates at 160 words per minute, and uses the real audio length once every line has been read aloud.
+
+## Every claim names its sources
+
+Each line that states a fact, number, or quote shows the source IDs it rests on (**S1**, **S5**, …). Select a chip to see that source's title, date, and facts. These tags are kept beside the script, never in its text, so voices, captions, and the teleprompter never read them.
+
+A claim that no source backs is flagged, with three fixes:
+
+- **Soften:** rewords it so it is no longer stated as fact. For example, "Most agent failures…" becomes "Many agent failures…". A softened line never contains a number or an absolute word such as _all_, _every_, _always_, _never_, or _most_.
+- **Add a source:** tags the line with one of the episode's sources.
+- **Remove:** takes the line out.
+
+**Approve the script** stays disabled while any claim is unsourced (for example **Fix 1 unsourced claim**). The link under it jumps to the line.
+
+## Hooks, style, and read aloud
+
+- **Write 3 hooks** offers three openings for the video and the Short, each a different kind: a **question**, a **bold claim**, and a **story**.
+  - **Use this hook** replaces only the opening lines.
+  - **Edit first** lets you change the wording before using it.
+- **Check the style** scores the draft from 0 to 100 against the Show's style profile and lists every issue behind the score:
+  - a word from the Show's avoid list, with a suggested replacement and **Fix**;
+  - a sentence that's too long;
+  - your usual intro or outro, if it's missing.
+- **Read aloud** plays the draft line by line in the cast's voices, with the Show's pronunciations. After approval, Studio reuses that audio for every line whose text did not change.
+- **Comments** can go on a line or a scene. On a scene, **Plan it as a capture scene →** marks it as product UI that needs a real [capture](./capture-scenes.mdx).
+
+## Approving
+
+**Approve the script** writes the video and the Short into the project as ordinary scripts:
+
+- **Ordinary Markdown.** Each script is plain Markdown in the usual grammar, with its Show, formats, roster, theme, and languages in the front matter. No audio is generated until you ask for it in Studio.
+- **New names.** Each script gets a new, unused name, so an existing script is never overwritten.
+- **Supporting files.** Each script gets its storyboard and a small sidecar file that holds the source tags for each line.
+
+Studio then opens on the video, and the episode moves to **Scenes** (see [the episode flow](./episode-flow.mdx)).
+
+Editing the script later in Studio doesn't reopen approval. The Script step shows it as **Edited after approval**. If a line with sources is reworded, its sources are kept but marked to re-check.
