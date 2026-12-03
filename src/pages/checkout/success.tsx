@@ -3,7 +3,7 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 import { useEffect, useState } from "react";
 import { resolveCheckoutApiUrl } from "@site/src/lib/checkout";
-import { trackConversion } from "@site/src/lib/analytics";
+import { trackConversion } from "@site/src/marketing/conversions";
 import styles from "./success.module.css";
 
 type CheckoutState = "checking" | "paid" | "processing" | "error";

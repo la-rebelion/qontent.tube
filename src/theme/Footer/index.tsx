@@ -1,7 +1,6 @@
 // Swizzled from @docusaurus/theme-classic Footer to preserve the product footer
 // across marketing, documentation, and blog routes.
 import Link from "@docusaurus/Link";
-import { OPEN_CONSENT_EVENT } from "@site/src/lib/consent";
 import styles from "./styles.module.css";
 
 export default function Footer(): React.ReactNode {
@@ -25,7 +24,7 @@ export default function Footer(): React.ReactNode {
           <Link to="/terms">Terms</Link>
           <button
             className={styles.cookieSettings}
-            onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
+            data-cookie-settings
             type="button"
           >
             Cookie settings

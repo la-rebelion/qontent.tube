@@ -2,14 +2,8 @@ import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import { themes as prismThemes } from "prism-react-renderer";
 
-// Hubspot account id
-const hubspot = {
-  accountId: "21339207",
-};
-const analytics = {
-  ga4: "G-8LXHQK6XEX",
-  gtm: "GTM-582KKGFV",
-};
+import { marketingHeadTags } from "./marketing.config";
+
 const isDevelopment = process.env.NODE_ENV !== "production";
 const config: Config = {
   title: "Qontent Tube",
@@ -138,39 +132,10 @@ const config: Config = {
       },
     ]
   ],
-  // Analytics load order matters: Google Consent Mode defaults ("denied") must
-  // reach the dataLayer before GA4 and GTM. The preset's gtag/googleTagManager
-  // plugins inject their tags first, so both are loaded here instead. A stored
-  // choice (see src/lib/consent.ts) is re-applied before anything is measured.
-  headTags: [
-    {
-      tagName: "script",
-      attributes: {},
-      innerHTML: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{var c=JSON.parse(localStorage.getItem('qt-consent'));if(c&&c.version===1){var m=c.marketing&&navigator.globalPrivacyControl!==true?'granted':'denied';gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:m,ad_user_data:m,ad_personalization:m})}}catch(e){}`,
-    },
-    ...(isDevelopment
-      ? []
-      : [
-          {
-            tagName: "script",
-            attributes: {
-              async: "true",
-              src: `https://www.googletagmanager.com/gtag/js?id=${analytics.ga4}`,
-            },
-          },
-          {
-            tagName: "script",
-            attributes: {},
-            innerHTML: `gtag('js',new Date());gtag('config','${analytics.ga4}');`,
-          },
-          {
-            tagName: "script",
-            attributes: {},
-            innerHTML: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${analytics.gtm}');`,
-          },
-        ]),
-  ],
-  clientModules: ["./src/clientModules/analytics.ts"],
+  // Consent Mode defaults, GA4, GTM and HubSpot, in consent-safe order
+  // (see marketing.config.ts). Don't use the preset's gtag/googleTagManager.
+  headTags: marketingHeadTags(isDevelopment),
+  clientModules: ["./src/marketing/clientModule.ts"],
   scripts: [
     {
       src: "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",

@@ -16,7 +16,7 @@ Our starting point is simple: your scripts and projects are yours. We collect on
 
 You may provide:
 
-- Your email address when requesting a private-preview download.
+- Your email address when requesting a private-preview download or subscribing to product updates.
 - Email-verification, passwordless session, consent, and download-fulfillment information.
 - Billing, purchase, and license information if you used a historical or future paid offer.
 - Messages, diagnostics, screenshots, or project excerpts you intentionally include in a support request.
@@ -35,7 +35,7 @@ When you visit the website or use email verification, downloads, or checkout, ou
 
 Qontent Tube uses Cloudflare infrastructure and Turnstile for security. Turnstile evaluates browser and request signals and returns a verification result to our email-verification and download service. Learn more in [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
-Analytics and advertising tools run only as described in the next section and, apart from Google Analytics' cookieless mode, only with your consent.
+Analytics and advertising tools run only as described in the next section and, apart from Google Analytics' cookieless mode, only with your consent. The HubSpot tracking code used for newsletter sign-ups runs on every page, as described in the next section.
 
 ## 2a. Cookies, analytics, and advertising
 
@@ -46,12 +46,15 @@ When you first visit the website, a cookie banner asks for your choice. Nothing 
 | Essential | Cloudflare, Turnstile, Better Auth session cookie, your cookie choice | Always on | Security, email verification, downloads, and remembering your choice. |
 | Analytics | Google Analytics 4 (via Google tag and Google Tag Manager) | Off | Measures visits, pages viewed, and general site usage. |
 | Advertising | Reddit Pixel | Off | Measures whether our Reddit ads lead to visits, private-preview requests, and purchases. |
+| Forms and email updates | HubSpot tracking code | Always on | Records newsletter sign-ups in our CRM and associates them with your visits to this site. |
 
 **Your choice is stored in your browser.** We save your selection, the date and time you made it, and the consent version in your browser's local storage (`qt-consent`). It is not sent to our servers. Clearing your browser storage, or a new consent version after this policy or our tools change, shows the banner again.
 
 **Google Analytics.** We use Google Consent Mode. Until you accept analytics, Google tags run in a restricted mode that does not set analytics or advertising cookies; Google may receive limited, cookieless signals (such as the page and a timestamp) that it uses only in aggregate. If you accept, Google Analytics sets cookies and processes usage and device information under [Google's Privacy Policy](https://policies.google.com/privacy). See also [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 **Reddit Pixel.** If you accept advertising, the Reddit Pixel loads and records page visits. When you complete a private-preview request it also records a lead event with your verified email address, and when a checkout is confirmed it records a purchase event with the checkout identifier. The Reddit Pixel hashes your email address in your browser before sending it. Reddit uses this information to measure and improve our ad campaigns and may combine it with information it holds about you as a Reddit user, under [Reddit's Privacy Policy](https://www.reddit.com/policies/privacy-policy). If you reject advertising, the Reddit Pixel does not load and none of this information is sent.
+
+**HubSpot.** When you subscribe to Qontent Tube updates through the newsletter form, HubSpot records the email address you entered in our CRM, along with the page you were on and, through the `hubspotutk` cookie, your earlier visits to this site. HubSpot processes this under [HubSpot's Privacy Policy](https://legal.hubspot.com/privacy-policy). Every update email includes an unsubscribe link.
 
 Withdrawing consent stops future collection on this website; it does not undo processing that already happened. Turning advertising off reloads the page so the Reddit Pixel is removed.
 
@@ -142,6 +145,7 @@ We share information only as reasonably necessary with service providers such as
 - Twilio for transactional verification and download email delivery.
 - Google (Analytics and Tag Manager) for website measurement, as described in section 2a.
 - Reddit for advertising measurement, only if you accept advertising cookies, as described in section 2a.
+- HubSpot for newsletter sign-ups and email updates, as described in section 2a.
 - Voice or AI providers you choose to connect.
 - Social networks you choose to connect (for example Google/YouTube, Meta, TikTok, X, and LinkedIn), which receive what you choose to publish directly from your computer.
 - Professional advisers or authorities when required by law.
