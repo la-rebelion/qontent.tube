@@ -3,6 +3,7 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 import { useEffect, useState } from "react";
 import { resolveCheckoutApiUrl } from "@site/src/lib/checkout";
+import { trackConversion } from "@site/src/lib/analytics";
 import styles from "./success.module.css";
 
 type CheckoutState = "checking" | "paid" | "processing" | "error";
@@ -36,7 +37,9 @@ export default function CheckoutSuccess() {
         return (await response.json()) as CheckoutStatusResponse;
       })
       .then((checkout) => {
-        setState(checkout.paymentStatus === "paid" ? "paid" : "processing");
+        const paid = checkout.paymentStatus === "paid";
+        setState(paid ? "paid" : "processing");
+        if (paid) trackConversion("Purchase", { conversionId: sessionId });
       })
       .catch(() => setState("error"));
   }, [siteConfig.customFields?.checkoutApiUrl]);

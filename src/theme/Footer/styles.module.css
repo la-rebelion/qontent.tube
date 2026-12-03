@@ -97,3 +97,18 @@
     justify-self: center;
   }
 }
+
+.cookieSettings {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--qt-muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.cookieSettings:hover {
+  color: var(--qt-primary-dark);
+}

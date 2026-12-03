@@ -2,6 +2,7 @@ import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import { resolveCheckoutApiUrl } from "@site/src/lib/checkout";
+import { trackConversion } from "@site/src/lib/analytics";
 import styles from "./landing.module.css";
 
 type Step = "checking" | "email" | "otp" | "verified" | "fulfilling" | "ready";
@@ -280,6 +281,7 @@ export default function PreviewDownload() {
       setDownloads(payload);
       setMessage("");
       setStep("ready");
+      trackConversion("Lead", { email: sessionEmail });
     } catch {
       setStep("verified");
       setMessage("The download service could not be reached. Try again.");

@@ -57,6 +57,27 @@ Your rights in generated output may also depend on the terms of the voice or AI 
 
 Do not use Qontent Tube to impersonate, deceive, defame, harass, or violate another person's intellectual-property, privacy, publicity, or contractual rights.
 
+### Social publishing
+
+Social publishing is an optional feature that lets you connect an external provider account you manage, and publish videos from Qontent Tube to those accounts. The feature uses third-party platforms and requires you to sign in through the provider login process and grant the permissions Qontent Tube requests.
+
+By connecting an account, you authorize Qontent Tube to:
+
+- Publish the videos, captions, and related content you submit to the third-party account you select.
+- If you grant the optional insights permission, read performance results (such as views, reach, and watch time) for posts Qontent Tube itself published. Publishing does not require this permission.
+
+You are responsible for:
+
+- Having the right to connect each account, and to publish to it.
+- The content you publish, including confirming you hold the rights and permissions described in section 4.
+- Complying with third-party terms, platform policies, and community standards, and with applicable law, for everything you publish.
+
+We do not guarantee that the third-party service will accept, display, or keep any post. Publication can fail or be limited because of platform review, rate limits, account standing, or changes to those services, and we are not responsible for actions the third-party service takes on your accounts or content, including removal, restriction, or suspension.
+
+You may revoke Qontent Tube's access at any time in your third-party provider settings. Revoking access stops future publishing and insights requests. Posts already published remain under your control on the third-party service.
+
+Social publishing depends on third-party services described in section 5. If a third-party provider changes or discontinues the relevant APIs or permissions, the feature may change or become unavailable.
+
 ## 5. Third-party providers and costs
 
 Qontent Tube may connect to third-party voice, AI, infrastructure, and payment providers. Those services are governed by their own terms and privacy policies.

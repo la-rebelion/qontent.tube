@@ -1,11 +1,7 @@
-// Fire a Reddit Pixel PageVisit on client-side (SPA) navigations.
-// The initial page load is tracked by the inline snippet in docusaurus.config.ts.
-declare global {
-  interface Window {
-    rdt?: (...args: unknown[]) => void;
-  }
-}
-
+// Page views for client-side (SPA) navigations. Replaces the client module of
+// @docusaurus/plugin-google-gtag, which is no longer used (see the headTags in
+// docusaurus.config.ts). window.rdt only exists after advertising consent;
+// GA respects Consent Mode on its own.
 export function onRouteDidUpdate({
   location,
   previousLocation,
@@ -13,7 +9,24 @@ export function onRouteDidUpdate({
   location: Location;
   previousLocation: Location | null;
 }) {
-  if (previousLocation && location.pathname !== previousLocation.pathname) {
+  if (
+    !previousLocation ||
+    (location.pathname === previousLocation.pathname &&
+      location.search === previousLocation.search &&
+      location.hash === previousLocation.hash)
+  ) {
+    return;
+  }
+  if (location.pathname !== previousLocation.pathname) {
     window.rdt?.("track", "PageVisit");
   }
+  // The document title updates on the next tick (react-helmet-async).
+  setTimeout(() => {
+    window.gtag?.(
+      "set",
+      "page_path",
+      location.pathname + location.search + location.hash,
+    );
+    window.gtag?.("event", "page_view");
+  });
 }
