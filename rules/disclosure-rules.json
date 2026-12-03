@@ -1,0 +1,73 @@
+{
+  "schema": "qontent-tube/disclosure-rules@1",
+  "version": "2026.11.30-1",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "platforms": {
+    "youtube": {
+      "labels": [
+        {
+          "id": "youtube-altered-content",
+          "label": "Altered or synthetic content",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "synthetic-character", "ai-image"],
+          "help": "YouTube asks creators to disclose realistic altered or synthetic content, including AI voices."
+        }
+      ]
+    },
+    "tiktok": {
+      "labels": [
+        {
+          "id": "tiktok-ai-generated",
+          "label": "AI-generated content",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "synthetic-character", "ai-image"],
+          "help": "TikTok asks creators to label content that is AI-generated or significantly edited with AI."
+        }
+      ]
+    },
+    "instagram": {
+      "labels": [
+        {
+          "id": "meta-ai-info",
+          "label": "AI info",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "ai-image"],
+          "help": "Meta asks creators to add the AI label to photorealistic video or realistic audio made with AI."
+        }
+      ]
+    },
+    "facebook": {
+      "labels": [
+        {
+          "id": "meta-ai-info",
+          "label": "AI info",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "ai-image"],
+          "help": "Meta asks creators to add the AI label to photorealistic video or realistic audio made with AI."
+        }
+      ]
+    },
+    "x": {
+      "labels": [
+        {
+          "id": "x-synthetic-media",
+          "label": "Synthetic media",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "ai-image"],
+          "help": "X's synthetic and manipulated media policy: say in the post when audio or images are AI-generated."
+        }
+      ]
+    },
+    "linkedin": {
+      "labels": [
+        {
+          "id": "linkedin-made-with-ai",
+          "label": "Made with AI",
+          "field": "madeWithAi",
+          "requiredWhen": ["ai-voice", "synthetic-character", "ai-image"],
+          "help": "Say in the post that AI voices or visuals were used."
+        }
+      ]
+    }
+  }
+}

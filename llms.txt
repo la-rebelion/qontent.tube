@@ -1,0 +1,50 @@
+# tie.md the SDD-first Documentation
+
+> A local-first visual control plane for SDD-first projects
+
+This file contains links to documentation sections following the llmstxt.org standard.
+
+## Table of Contents
+
+- [Runtime and provider requirements](https://qontent.tube/docs/requirements): Check the operating system, media tools, provider accounts, and API keys needed for each Qontent Tube workflow.
+- [Studio and the animated stage](https://qontent.tube/docs/studio-and-stage): Script, Script + Stage, and Storyboard views; the timeline; previewing before voice exists.
+- [Characters](https://qontent.tube/docs/characters): Build characters with AI or procedurally, cast them for your speakers, and watch them talk.
+- [Make a product demo](https://qontent.tube/docs/product-demo-workflow): A complete workflow for a product video built from real captures, and what it costs.
+- [Productions](https://qontent.tube/docs/productions): Run a demo recipe from capture to finished videos in one resumable production, with people deciding at every gate.
+- [Connected accounts](https://qontent.tube/docs/connected-accounts): Connect YouTube, Instagram, Facebook, TikTok, X, and LinkedIn destinations, see what each can publish, and reconnect or disconnect them safely.
+- [Work with files and storage](https://qontent.tube/docs/files-and-storage): Keep portable Markdown, choose local storage, and safely reconcile changes from external editors.
+- [Topic radar](https://qontent.tube/docs/topic-radar): Watch feeds, channels, keywords, and comments on your own posts, and get scored topic suggestions for a Show, each with its reason.
+- [Generate and play narration](https://qontent.tube/docs/generation-and-playback): Understand generation scopes, stale clips, retries, continuous playback, and source highlighting.
+- [Languages](https://qontent.tube/docs/languages): Translate scripts into linked drafts, re-voice them per language, and keep them in sync.
+- [The episode flow](https://qontent.tube/docs/episode-flow): Follow an episode from Start to Learn with one flow bar that shows where each step stands and what it is waiting for.
+- [Themes](https://qontent.tube/docs/themes): Brand the stage with colors, your own fonts, and design rules for AI; check readability, and choose where a theme applies.
+- [Qontent Tube documentation](https://qontent.tube/docs/): Learn how to turn a structured Markdown script into organized, multi-voice narration.
+- [AI drafting](https://qontent.tube/docs/ai-drafting): Draft scripts and storyboards from a topic with your own AI key or manual copy and paste.
+- [Productions in CI](https://qontent.tube/docs/ci): Produce demo videos unattended in CI, within limits a person reviewed in advance, and stop for everything else.
+- [Guided scene regeneration](https://qontent.tube/docs/guided-regeneration): Tell AI what a scene should show, give it a diagram or image as inspiration, and review the result beside the current scene before anything changes.
+- [AI adaptation](https://qontent.tube/docs/ai-adaptation): Optionally let AI explain a capture as an animation or new media, with consent for every run and the original always kept.
+- [Agents and automation](https://qontent.tube/docs/agents-and-automation): Let a coding agent, a script, or an MCP client run demo productions through a stable contract, without ever deciding for a person.
+- [Rendering videos](https://qontent.tube/docs/rendering): Export MP4 videos with captions and chapters on your computer, in 16:9, 9:16, or 4:5.
+- [Start an episode](https://qontent.tube/docs/start-an-episode): Turn an idea and the material behind it (links, files, images, videos, voice notes) into a saved episode, read on your computer.
+- [Build rosters and choose voices](https://qontent.tube/docs/rosters-and-voices): Create reusable casts, assign voices, adjust pace, and organize scripts with presets.
+- [Shows](https://qontent.tube/docs/shows): Keep a channel or series' writing voice, spoken voice, defaults, and history in one preset that every episode follows.
+- [Demo recipes](https://qontent.tube/docs/demo-recipes): Keep a product-demo video as one reviewable file beside your product's code, and move it between Studio, repositories, and computers.
+- [Capture a product demo](https://qontent.tube/docs/capture-a-product-demo): Describe a demo video in plain words, review its plan, record the takes, and run the whole production from Studio.
+- [Queue & results](https://qontent.tube/docs/queue-and-results): See the week's posts by day, what happened to each one, how it performs in each platform's own words, and suggestions from your own posts.
+- [Research and the brief](https://qontent.tube/docs/research-and-brief): Summarize every source with cited facts, settle where sources disagree, and approve a short brief before any script is written.
+- [Capture scenes](https://qontent.tube/docs/capture-scenes): Show real screenshots and recordings in a scene, with regions, camera, and overlays that never redraw the source.
+- [Create your first voiceover](https://qontent.tube/docs/getting-started): Create a Qontent Tube project, roster, and two-scene script, then generate and play the narration.
+- [Scheduled publishing](https://qontent.tube/docs/scheduled-publishing): Post a confirmed batch at a time you choose, from this computer or, if you opt in, from QT Cloud while your computer is off.
+- [Publishing to YouTube](https://qontent.tube/docs/publishing-to-youtube): Post a reviewed video to YouTube as a landscape video, a vertical Short candidate, or both, and follow each upload until it is published.
+- [Packaging](https://qontent.tube/docs/packaging): Prepare the title, description with chapters and sources, tags, cover, and AI-disclosure labels for each approved video, then open Publish with all...
+- [Record your lines](https://qontent.tube/docs/record-your-lines): Perform your own character's lines in the teleprompter, one at a time, with a cue, a countdown, and takes kept on your computer.
+- [Storyboards](https://qontent.tube/docs/storyboards): Edit scene elements with forms, anchor them to lines, approve and lock scenes, and add backgrounds.
+- [Write scripts in Markdown](https://qontent.tube/docs/writing-scripts): Format Qontent Tube titles, scenes, speakers, dialogue, production directions, and metadata.
+- [Publish composer](https://qontent.tube/docs/publish-composer): Prepare one video for many destinations, with short cuts from chapters, platform text limits, AI suggestions you review, and checks before anything...
+- [Script review](https://qontent.tube/docs/script-review): Draft one script per format from the approved brief, check every claim's sources, pick a hook, hear it read aloud, and hand it to Studio.
+- [Learn](https://qontent.tube/docs/learn): See your Show's episode results grouped by the choices you made, and accept, reject, or undo evidence-based suggestions for the Show.
+- [Mobile and feed formats](https://qontent.tube/docs/mobile-formats): Adapt each scene for Shorts, Reels, and TikTok in 9:16, and for Instagram, Facebook, and LinkedIn feeds in 4:5, with the same storyboard and voice.
+- [Record takes](https://qontent.tube/docs/recording-takes): Rehearse and record web, terminal, and pre-recorded footage on your computer, with secrets by name and hooks you trust.
+- [Desktop app and troubleshooting](https://qontent.tube/docs/desktop-and-troubleshooting): Learn how Qontent Tube starts, stores credentials, shuts down, and recovers from common Windows and Linux issues.
+- [Validate and approve](https://qontent.tube/docs/validate-and-approve): See every capture problem linked to its field, complete a privacy review, approve scenes, and prove what each render used.
+- [Publishing to Instagram, Facebook, TikTok, X, and LinkedIn](https://qontent.tube/docs/publishing-to-social-networks): Post one reviewed batch to several networks at once, see each platform's limits before you confirm, and know what to do when one network needs you.
